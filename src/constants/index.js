@@ -1,0 +1,1 @@
+export { GAME_CONFIG, INITIAL_STATE, KEYS, LOCAL_STORAGE_KEYS } from './gameConfig';
